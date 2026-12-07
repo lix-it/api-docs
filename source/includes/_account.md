@@ -153,7 +153,7 @@ print(response.json())
 }
 ```
 
-`recruiterReady` is `true` when the account has LinkedIn Recruiter and a valid session, so it can be used as the `viewer_id` for Recruiter requests.
+`recruiterReady` is `true` when the account has LinkedIn Recruiter and a valid session, so it can be used as the `viewer_id` for Recruiter requests. All three ready fields are `false` while LinkedIn has the account under review.
 
 The `warmup` object is only present when the account warmup feature is enabled for the account. When warmup is complete the `status` field becomes `"completed"` and the `consecutiveActiveDays` and `dailyAvailable`/`hourlyAvailable` fields reach their `dailyTotal`/`hourlyTotal` values.
 
@@ -211,7 +211,7 @@ print(response.json())
 ]
 ```
 
-`recruiterReady` is `true` when the account has LinkedIn Recruiter and a valid session, so it can be used as the `viewer_id` for Recruiter requests.
+`recruiterReady` is `true` when the account has LinkedIn Recruiter and a valid session, so it can be used as the `viewer_id` for Recruiter requests. All three ready fields are `false` while LinkedIn has the account under review.
 
 The `warmup` object is only present when the account warmup feature is enabled for the account. When warmup is complete the `status` field becomes `"completed"` and the `consecutiveActiveDays` and `dailyAvailable`/`hourlyAvailable` fields reach their `dailyTotal`/`hourlyTotal` values.
 
