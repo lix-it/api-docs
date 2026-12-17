@@ -202,18 +202,19 @@ Retrieves up to 50 results per page.
 
 Parameter | Description
 --------- | -----------
-company_link | The LinkedIn URL of the company whose posts you want to retrieve (e.g., https://www.linkedin.com/company/linkedin). Provide company_link XOR sales_nav_url.
+profile_link | The LinkedIn company URL or Sales Navigator company URL of the company whose posts you want to retrieve. Slugs are resolved the same way as the followers endpoint. Provide exactly one of profile_link, linkedin_url or sales_nav_url.
 
 #### Optional Parameters
 Parameter | Description
 --------- | -----------
-sales_nav_url | The Sales Navigator company URL (e.g., https://www.linkedin.com/sales/company/1337) instead of company_link.
+linkedin_url | The LinkedIn company URL (e.g., https://www.linkedin.com/company/linkedin) instead of profile_link.
+sales_nav_url | The Sales Navigator company URL (e.g., https://www.linkedin.com/sales/company/1337) instead of profile_link.
 start            | The start index of the posts to return. The default value is 0.
 viewer_id | The Lix viewer id of the account you would like to view this search as
 pagination_token | Token for paginated results. Use the token from the previous response to get the next page.
 
 ```shell
-curl "https://api.lix-it.com/v1/organisation/li/activity/posts?company_link=https://www.linkedin.com/company/linkedin&start=0" \
+curl "https://api.lix-it.com/v1/organisation/li/activity/posts?profile_link=https://www.linkedin.com/company/linkedin&start=0" \
   -H "Authorization: lixApiKey"
 ```
 
@@ -221,7 +222,7 @@ curl "https://api.lix-it.com/v1/organisation/li/activity/posts?company_link=http
 import requests
 
 
-url = "https://api.lix-it.com/v1/organisation/li/activity/posts?company_link=https://www.linkedin.com/company/linkedin&start=0"
+url = "https://api.lix-it.com/v1/organisation/li/activity/posts?profile_link=https://www.linkedin.com/company/linkedin&start=0"
 
 payload={}
 headers = {
